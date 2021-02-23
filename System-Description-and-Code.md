@@ -4,8 +4,14 @@
 3. Send photos with location information to the designated mailbox
 4. The system starts up at a fixed time interval to execute the above procedures, and then shut down
 5. The system parameters can be modified by sending mail
+6. The system can charge the battery through the solar panel
 
 二、System Image
 ![systemimage](https://user-images.githubusercontent.com/79480858/108919551-29851600-766e-11eb-951d-42baec3a0090.jpg)
 
-三、Hardware List
+三、Mian Hardware List
+1. Raspberry Pie Zero
+2. SIM7600X 4G & LTE Cat-1 HAT
+3. Pisugar 2
+
+四、System Code
