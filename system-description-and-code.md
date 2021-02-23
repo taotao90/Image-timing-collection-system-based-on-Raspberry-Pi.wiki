@@ -6,5 +6,5 @@
 5.The system parameters can be modified by sending mail
 
 2.system image
-![systemimgae](/home/pi/system.jpg)
+![systemimage](https://user-images.githubusercontent.com/79480858/108919551-29851600-766e-11eb-951d-42baec3a0090.jpg)
 3.system code
