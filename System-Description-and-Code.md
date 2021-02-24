@@ -14,7 +14,7 @@
 2. SIM7600X 4G & LTE Cat-1 HAT
 3. Pisugar 2
 
-四、System Code
+四、Main Code
 1.  [Collect GPS information and embed images.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Collect%20GPS%20information%20and%20embed%20images.py)
 2. [Power on and power off regularly.sh](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Power%20on%20and%20power%20off%20regularly.sh) 
 3. [Send mail to modify system parameters.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Send%20mail%20to%20modify%20system%20parameters.py) 
