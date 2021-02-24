@@ -15,8 +15,8 @@
 3. Pisugar 2
 
 四、System Code
-1.  [Collect GPS information and embed images](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Collect%20GPS%20information%20and%20embed%20images.py)
-2. [Power on and power off regularly](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Power%20on%20and%20power%20off%20regularly.sh) 
-3. [Send mail to modify system parameters](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Send%20mail%20to%20modify%20system%20parameters.py) 
-4. [Send photos with location information to the designated mailbox](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Send%20photos%20with%20location%20information%20to%20the%20designated%20mailbox.py) 
+1.  [Collect GPS information and embed images.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Collect%20GPS%20information%20and%20embed%20images.py)
+2. [Power on and power off regularly.sh](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Power%20on%20and%20power%20off%20regularly.sh) 
+3. [Send mail to modify system parameters.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Send%20mail%20to%20modify%20system%20parameters.py) 
+4. [Send photos with location information to the designated mailbox.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Send%20photos%20with%20location%20information%20to%20the%20designated%20mailbox.py) 
 5. [Take photos and save them to the system.py](https://github.com/taotao90/Image-timing-collection-system-based-on-Raspberry-Pi/blob/main/Take%20photos%20and%20save%20them%20to%20the%20system.py) 
