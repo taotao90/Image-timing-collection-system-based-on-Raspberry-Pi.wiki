@@ -9,7 +9,7 @@
 二、System Image
 ![systemimage](https://user-images.githubusercontent.com/79480858/108919551-29851600-766e-11eb-951d-42baec3a0090.jpg)
 
-三、Mian Hardware List
+三、Main Hardware List
 1. Raspberry Pie Zero
 2. SIM7600X 4G & LTE Cat-1 HAT
 3. Pisugar 2
